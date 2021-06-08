@@ -1,4 +1,4 @@
 
 ## Core
 
-* [方法调试](method-debug.md)
+* [方法调试](方法调试.md)
